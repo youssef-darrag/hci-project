@@ -1,11 +1,13 @@
 # 💊 Smart Pharmacy App Redesign – HCI Project
 
 ## 📋 Overview
+
 This project documents the complete UX/UI redesign of the **Smart Pharmacy** application, conducted as part of a Human-Computer Interaction (HCI) course. The redesign focuses on enhancing user experience, visual communication, and operational efficiency through evidence-based design principles.
 
 ---
 
 ## ✨ Key Improvements
+
 1. **🎨 Color Palette Redesign**  
    - Replaced psychologically intense red with trust-building blue tones.
    - Improved readability, reduced eye strain, and reinforced professionalism.
@@ -25,18 +27,21 @@ This project documents the complete UX/UI redesign of the **Smart Pharmacy** app
 ---
 
 ## 📁 Files Included
+
 - `Smart Pharmacy Redesign.pptx` – Presentation slides with before/after visuals.
 - `Project explanation and analysis.pdf` – Detailed design rationale and analysis.
 
 ---
 
 ## 👥 Team
-- Youssef Fawzy Al-Mursi Abdel-Azim Darrag  
-- Reham Hany Ali Talab
+
+- Youssef Fawzy Al-Mursi Abdel-Azim Darrag  - [GitHub](https://github.com/youssef-darrag) <br />
+- Reham Hany Ali Talab  - [GitHub](https://github.com/Reham-H-Talab) <br />
 
 ---
 
 ## 🎯 Purpose
+
 This repository serves as a portfolio piece demonstrating user-centered design thinking, interface optimization, and the application of HCI principles in a real-world healthcare context.
 
 ---
